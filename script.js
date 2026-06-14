@@ -4,11 +4,11 @@ let currentChannelName = 'T Sports HD';
 
 //live chanel link
 const streamUrls = {
-  tsports:    'https://www.youtube.com/embed/9LOgzNdqeWc?si=MOLczwVjxaqyZ6lv" title="YouTube video player',
+  tsports:    'https://www.youtube.com/embed/cOB3nSvju7Q?si=2b1beyD7jesvWONP" title="YouTube video player',
   gazi:       'https://www.youtube.com/embed/ITx_k7uNFP4?si=gsl4bQpLtgUosCnU" title="YouTube video player',
   btv:        'https://www.youtube.com/embed/hIV9NxKT8cY?si=9c4I_EGFNY1tpo5I" title="YouTube video player',
-  sony:       'https://www.youtube.com/embed/live_stream?channel=UCeRIKyeZGX0zmTFAspFwnGg&autoplay=1&muted=1',
-  star:       'https://www.youtube.com/embed/live_stream?channel=UCggkUbGGiuWFTFqr3jDGcew&autoplay=1&muted=1',
+  Jumuna:       'https://www.youtube.com/embed/dpRmnIcjKPs?si=rJQOWVmmXVeMxvP-',
+  star:       'https://www.youtube.com/embed/6b_-1NWbnGY?si=xl0tRe7Gr-vwHIia',
   beinsports: 'https://www.youtube.com/embed/live_stream?channel=UCEcNWGHfkrXWj-n8Wab5HNw&autoplay=1&muted=1',
   espn:       'https://www.youtube.com/embed/live_stream?channel=UCiWLfSweyRNmLpgEHekhoAg&autoplay=1&muted=1',
   fox:        'https://www.youtube.com/embed/UCDSmGCEqOHkBYCCJTuBVMlg&autoplay=1&muted=1',
